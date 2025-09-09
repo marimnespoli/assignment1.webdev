@@ -1,0 +1,130 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { font-family: 'Montserrat', Arial, sans-serif; }
+
+/* Header */
+header {
+  background: #000;              
+  height: 180px;               
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;                     
+}
+
+.header-logo {
+  width: 80px;                    
+  height: auto;
+}
+
+.header-text h1 {
+  font-size: 42px;
+  font-weight: 900;               
+  text-transform: uppercase;    
+  letter-spacing: 2px;            
+  margin: 0;
+}
+
+.header-text p {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 4px 0 0;
+  text-transform: uppercase;      
+  letter-spacing: 1px;
+}
+
+/* Banner photo under header */
+.banner {
+  text-align: center; /* centraliza a imagem */
+  margin: 0;
+}
+
+.banner-img {
+  width: 100%;        /* ocupa toda largura */
+  height: auto;       /* mantém proporção */
+  display: block;
+}
+
+figure {
+  display: block;
+  text-align: center;
+  margin: 20px auto;
+  background-color: #000;
+}
+
+figure img {
+  max-width: 60%;        /* shrink image size (try 40–70% as needed) */
+  height: auto;          /* keeps proportions */
+  display: inline-block; /* aligns with text-align: center */
+}
+
+figcaption {
+  caption-side: bottom;
+  font-style: bold;
+  font-size: bigger;
+  margin-top: 20px;
+  text-transform: uppercase;
+  
+
+}
+
+/* Banner with photo */
+
+.highlight {
+  background: url("./canva.png") center/cover no-repeat;
+  min-height: 500px;     
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.highlight-img {
+  max-width: 60%;
+  height: auto;
+  z-index: 1;
+  border-radius: 10px;
+  margin-left: 400px;
+
+}
+
+/* Bottom */
+
+.bottom-banner {
+  background-color: #000;       
+  min-height: 30px;              
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;                   
+  font-size: larger;
+
+}
+
+.paragraph-box {
+  background-color: #000;
+  color: #fff;          
+  text-align: center;     
+  font-size: 16px;       
+  margin: 0;             
+  padding-top: 30px;          
+}
+
+.center-box {
+  width: 60%;              
+  margin: 0 auto;          
+  padding: 20px;           
+  border: 2px solid rgb(255, 255, 255); 
+  box-sizing: border-box;  
+
+}
+
+.paragraph-box p {
+  margin-bottom: 15px; 
+}
+
